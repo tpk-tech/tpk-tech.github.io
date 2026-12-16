@@ -1,9 +1,9 @@
-TPK TECH MULTI-PAGE WEBSITE
+TPK TECH MULTI-PAGE WEBSITE — GLOSSY PURPLE REFRESH
 
-Files: index.html (Home), about.html, services.html, ai-innovation.html, contact.html, logo.png.
+Included: index.html (Home), about.html, ai-innovation.html, contact.html, logo.png.
 
-Upload ALL files to the root of your GitHub Pages repository. Keep the file names and logo.png together. Replace the old index.html. Commit the changes and wait for GitHub Pages to publish.
+Upload all included files together to the root of your GitHub Pages repository. Keep logo.png beside the HTML files, replace the old files, commit, and wait for GitHub Pages to publish.
 
-Features: responsive navigation, DM Sans + Manrope typography (Google Fonts with system fallbacks), shared light/dark theme toggle (saved in browser), lightweight inline SVG AI Muse illustrations, and the existing TPK Assist WhatsApp enquiry guide. TPK Assist is a guided enquiry tool, not a live AI chatbot.
+Brand direction: deep royal purple, violet and lavender highlights, glossy gradients, soft lavender backgrounds, DM Sans + Manrope typography. Existing page content, navigation, responsive layouts, theme controls and contact integrations are retained.
 
-Contact integrations retained from the previous site: FormSubmit email form, Google Form, WhatsApp and email.
+Note: services.html was not among the supplied uploads. If your navigation links to services.html, add that page before publishing or update the link.
