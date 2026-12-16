@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Explore TPK TECH software development, web development, QA automation and technology services."><meta name="theme-color" content="#1769e0"><title>Services | TPK TECH</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Explore TPK TECH software development, web development, QA automation and technology services."><meta name="theme-color" content="#5b21b6"><title>Services | TPK TECH</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>
     :root {
       --navy: #102a56;
       --blue: #1769e0;
@@ -339,7 +339,115 @@ html[data-theme="dark"] .theme-toggle{background:#13243b;color:#e8f1ff;border-co
 html[data-theme="dark"] .orbit{border-color:#4778b555}html[data-theme="dark"] .tech-card{background:transparent;border:0}html[data-theme="dark"] .page-hero .eyebrow{background:#13243b;border-color:#304866}
 .ai-page-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}.ai-visual{min-height:350px;display:grid;place-items:center;position:relative}.ai-visual svg{width:min(100%,340px);height:auto;filter:drop-shadow(0 20px 28px #1769e022)}.ai-points{display:grid;gap:15px;margin-top:24px}.ai-point{padding:17px 19px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}.ai-point strong{display:block;color:var(--navy);margin-bottom:4px}.ai-point p{font-size:14px;color:var(--muted)}
 @media(max-width:700px){.nav-tools{gap:6px}.theme-toggle{padding:9px 10px;font-size:11px}.ai-page-grid{grid-template-columns:1fr}.page-hero{padding:54px 0 42px}}
-</style></head><body><div class="topbar"><div class="container topbar-inner"><span>Technology solutions for ambitious businesses</span><span><a href="mailto:mmkp7105@gmail.com">mmkp7105@gmail.com</a> &nbsp;|&nbsp; <a href="https://wa.me/919789317098" target="_blank" rel="noopener">WhatsApp: +91 97893 17098</a></span></div></div><header><div class="container nav"><a class="brand" href="index.html" aria-label="TPK TECH home"><img src="logo.png" alt="TPK TECH — Innovate. Develop. Test. Transform." class="brand-logo"></a><button type="button" class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-controls="navLinks" aria-expanded="false">☰</button><nav class="nav-links" id="navLinks" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="about.html" class="">About</a><a href="services.html" class="active">Services</a><a href="ai-innovation.html" class="">AI & Innovation</a><a href="contact.html" class="">Contact</a></nav><div class="nav-tools"><button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch colour theme">☾ Dark</button><a class="nav-cta" href="contact.html">Let's Talk ↗</a></div></div></header><main class="page-content"><section class="page-hero"><div class="container"><div class="section-kicker">Our services</div><h1>Everything you need to<br><span>build with confidence.</span></h1><p>One connected partner for development, web experiences, software quality and practical technology support.</p></div></section><section class="services" id="services">
+
+    /* TPK TECH — glossy royal purple refresh */
+    :root {
+      --navy:#241044;
+      --blue:#7c3aed;
+      --blue-dark:#5b21b6;
+      --sky:#f1eaff;
+      --ink:#241b35;
+      --muted:#716681;
+      --line:#e9def8;
+      --white:#fff;
+      --shadow:0 18px 50px rgba(91,33,182,.13);
+      --page-bg:#fff;
+      --surface:#fff;
+      --surface-soft:#faf7ff;
+    }
+    body { background:var(--page-bg); color:var(--ink); }
+    .topbar { background:linear-gradient(100deg,#241044,#4c1d95 58%,#6d28d9); color:#f0e8ff; }
+    header { border-color:#eadff8; box-shadow:0 8px 28px rgba(55,25,92,.045); }
+    .brand { color:#32145e; }
+    .brand-mark { background:linear-gradient(135deg,#c084fc,#7c3aed 55%,#4c1d95); box-shadow:0 8px 22px #7c3aed44; }
+    .nav-links a:hover,.nav-links a.active { color:#7c3aed; }
+    .nav-cta,.btn { background:linear-gradient(110deg,#8b5cf6,#6d28d9 55%,#4c1d95); border-color:#7c3aed; box-shadow:0 8px 22px rgba(124,58,237,.18); }
+    .nav-cta:hover,.btn:hover { background:linear-gradient(110deg,#7c3aed,#5b21b6); box-shadow:0 12px 28px rgba(124,58,237,.28); }
+    .menu-btn { color:#5b21b6; }
+    .hero,.page-hero {
+      background:
+        radial-gradient(ellipse at 80% 22%,rgba(192,132,252,.22),transparent 34%),
+        radial-gradient(ellipse at 5% 95%,rgba(221,214,254,.55),transparent 30%),
+        linear-gradient(125deg,#fdfbff 0%,#f4edff 52%,#fbf8ff 100%);
+    }
+    .hero:before { border-color:#d8b4fe; box-shadow:0 0 0 42px #e9d5ff55,0 0 0 85px #e9d5ff33; }
+    .eyebrow { color:#6d28d9; background:#fff; border-color:#e9d5ff; box-shadow:0 8px 24px rgba(124,58,237,.09); }
+    h1,h2,h3,h4,.tech-card h3,.contact-box h3,.contact-box h4 { color:#2b1450; }
+    h1 span,.hero h1 span { background:linear-gradient(95deg,#4c1d95,#9333ea 48%,#c084fc); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .hero-copy,.section-head p,.muted,.tech-card p,.page-hero p { color:#716681; }
+    .orbit { border-color:rgba(147,51,234,.28); }
+    .orbit:before,.orbit:after { background:#9333ea; box-shadow:0 0 0 8px #9333ea1c; }
+    .tech-card { border-color:#eadcfb; box-shadow:0 25px 70px rgba(91,33,182,.12); }
+    .tech-icon,.service-icon,.contact-item b,.contact-avatar { background:linear-gradient(145deg,#f3e8ff,#e9d5ff); color:#7c3aed; }
+    .mini-tags span { background:#f6f0ff; border-color:#e8d9fb; color:#5b3688; }
+    .float-chip { border-color:#eadcfb; color:#3d2162; box-shadow:0 12px 30px rgba(91,33,182,.12); }
+    .service-card { border-color:#eadff7; }
+    .service-card:hover { border-color:#c4a2f3; box-shadow:0 18px 42px rgba(91,33,182,.12); }
+    .service-card:after { background:linear-gradient(135deg,#f3e8ff,#faf7ff); }
+    .service-card a,.section-kicker { color:#7c3aed; }
+    .about { background:linear-gradient(180deg,#fcfaff,#f6f0ff); }
+    .about-panel,.cta-inner { background:linear-gradient(120deg,#241044,#4c1d95 52%,#7c3aed); box-shadow:0 22px 50px rgba(91,33,182,.2); }
+    .expertise { border-color:#eadff7; background:linear-gradient(145deg,#fff,#fcfaff); }
+    .expertise:hover { box-shadow:0 14px 34px rgba(91,33,182,.1); }
+    .contact { background:#faf7ff; }
+    .contact-box { border-color:#eadff7; box-shadow:0 12px 35px rgba(91,33,182,.07); }
+    .contact-form input,.contact-form textarea,.assist-text { border-color:#dfd0f2; }
+    .contact-form input:focus,.contact-form textarea:focus { outline-color:#c4a2f3; border-color:#8b5cf6; }
+    .contact-form button.btn { background:linear-gradient(110deg,#8b5cf6,#5b21b6); }
+    .form-note { background:#f1eaff; color:#5b21b6; }
+    .gform-embed summary { color:#4c1d95; background:#f7f1ff; }
+    footer { background:linear-gradient(100deg,#1d1033,#32145e 60%,#4c1d95); }
+    .footer-links a:hover { color:#d8b4fe; }
+    .float-email { color:#7c3aed; border-color:#e6d8f8; }
+    .float-chat { background:linear-gradient(140deg,#9333ea,#4c1d95); }
+    .assist-panel { border-color:#e5d7f5; box-shadow:0 24px 80px rgba(45,18,79,.25); }
+    .assist-head { background:linear-gradient(120deg,#241044,#4c1d95,#7c3aed); }
+    .assist-option { border-color:#e7dcf5; color:#4c2875; }
+    .assist-option:hover,.assist-option.active { border-color:#8b5cf6; background:#f4edff; color:#5b21b6; }
+    .assist-submit { background:linear-gradient(110deg,#8b5cf6,#5b21b6); }
+    .assist-submit:hover { background:#4c1d95; }
+    a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible { outline-color:#a78bfa; }
+    .page-hero .section-kicker { color:#7c3aed; }
+    /* Dark mode — deep aubergine with luminous violet accents */
+    html[data-theme="dark"] {
+      --page-bg:#10091d; --surface:#1b102b; --surface-soft:#241638;
+      --ink:#f3eaff; --muted:#c1afd7; --line:#3b2853;
+      --navy:#f0e5ff; --blue:#c084fc; --blue-dark:#a855f7;
+      --sky:#2b1942; --shadow:0 18px 48px rgba(0,0,0,.32);
+    }
+    html[data-theme="dark"] body,html[data-theme="dark"] .services { background:var(--page-bg); color:var(--ink); }
+    html[data-theme="dark"] .topbar { background:linear-gradient(100deg,#160d25,#291342 60%,#3b1764); }
+    html[data-theme="dark"] header { background:rgba(16,9,29,.95); border-color:var(--line); }
+    html[data-theme="dark"] .brand { color:#f0e5ff; }
+    html[data-theme="dark"] .nav-links { color:#ddcbed; }
+    html[data-theme="dark"] .menu-btn,html[data-theme="dark"] .theme-toggle { background:#241638; color:#f0e5ff; border-color:#4a3264; }
+    html[data-theme="dark"] .hero,html[data-theme="dark"] .page-hero { background:radial-gradient(ellipse at 80% 25%,#9333ea35,transparent 34%),linear-gradient(125deg,#160d25,#211333 58%,#160d25); }
+    html[data-theme="dark"] h1,html[data-theme="dark"] h2,html[data-theme="dark"] h3,html[data-theme="dark"] h4,
+    html[data-theme="dark"] .tech-card h3,html[data-theme="dark"] .contact-box h3,html[data-theme="dark"] .contact-box h4 { color:#f3eaff; }
+    html[data-theme="dark"] .hero-copy,html[data-theme="dark"] .tech-card p,html[data-theme="dark"] .section-head p,
+    html[data-theme="dark"] .page-hero p,html[data-theme="dark"] .muted { color:#c1afd7; }
+    html[data-theme="dark"] .about,html[data-theme="dark"] .contact { background:#160d25; }
+    html[data-theme="dark"] .service-card,html[data-theme="dark"] .expertise,html[data-theme="dark"] .contact-box,
+    html[data-theme="dark"] .tech-card,html[data-theme="dark"] .assist-panel { background:#1b102b; border-color:#3b2853; color:#f3eaff; }
+    html[data-theme="dark"] .expertise { background:linear-gradient(145deg,#211333,#1a1029); }
+    html[data-theme="dark"] .check-list span,html[data-theme="dark"] .contact-item,html[data-theme="dark"] .contact-form label { color:#ddcbed; }
+    html[data-theme="dark"] .contact-form input,html[data-theme="dark"] .contact-form textarea,html[data-theme="dark"] .assist-text { background:#120b1f; color:#f3eaff; border-color:#4a3264; }
+    html[data-theme="dark"] .gform-embed summary { background:#241638; color:#f0e5ff; }
+    html[data-theme="dark"] .btn.secondary { background:#241638; color:#f0e5ff; border-color:#4a3264; }
+    html[data-theme="dark"] .mini-tags span,html[data-theme="dark"] .float-chip { background:#241638; color:#eadcff; border-color:#4a3264; }
+    html[data-theme="dark"] .assist-message { background:#2a1b3e; color:#eadcff; }
+    html[data-theme="dark"] .assist-option { background:#211333; color:#eadcff; border-color:#4a3264; }
+    html[data-theme="dark"] .assist-option:hover,html[data-theme="dark"] .assist-option.active { background:#35204e; border-color:#a855f7; color:#e9d5ff; }
+    html[data-theme="dark"] .orbit { border-color:#a855f744; }
+    html[data-theme="dark"] .eyebrow { background:#241638; border-color:#4a3264; color:#d8b4fe; }
+    html[data-theme="dark"] .service-card:after { background:linear-gradient(135deg,#2b1942,#1b102b); }
+    html[data-theme="dark"] .about-panel,html[data-theme="dark"] .cta-inner { background:linear-gradient(120deg,#241044,#4c1d95 52%,#6d28d9); }
+    html[data-theme="dark"] footer { background:#0c0614; }
+    @media(max-width:700px) {
+      html[data-theme="dark"] .nav-links { background:#1b102b; border-color:#3b2853; }
+    }
+
+  </style></head><body><div class="topbar"><div class="container topbar-inner"><span>Technology solutions for ambitious businesses</span><span><a href="mailto:mmkp7105@gmail.com">mmkp7105@gmail.com</a> &nbsp;|&nbsp; <a href="https://wa.me/919789317098" target="_blank" rel="noopener">WhatsApp: +91 97893 17098</a></span></div></div><header><div class="container nav"><a class="brand" href="index.html" aria-label="TPK TECH home"><img src="logo.png" alt="TPK TECH — Innovate. Develop. Test. Transform." class="brand-logo"></a><button type="button" class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-controls="navLinks" aria-expanded="false">☰</button><nav class="nav-links" id="navLinks" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="about.html" class="">About</a><a href="services.html" class="active">Services</a><a href="ai-innovation.html" class="">AI & Innovation</a><a href="contact.html" class="">Contact</a></nav><div class="nav-tools"><button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch colour theme">☾ Dark</button><a class="nav-cta" href="contact.html">Let's Talk ↗</a></div></div></header><main class="page-content"><section class="page-hero"><div class="container"><div class="section-kicker">Our services</div><h1>Everything you need to<br><span>build with confidence.</span></h1><p>One connected partner for development, web experiences, software quality and practical technology support.</p></div></section><section class="services" id="services">
 <div class="container">
 <div class="section-head">
 <div class="section-kicker">What we do</div>
