@@ -870,3 +870,12 @@ html body .nav-links a{white-space:nowrap}
   html body .nav-cta{display:none}
   html[data-theme="dark"] body .nav-links{background:#150a26;border-bottom-color:#3b2563;box-shadow:0 18px 30px rgba(0,0,0,.4)}
 }
+
+/* ---- Spacing fixes: banner vs CTA bar vs footer, and floating buttons vs footer text ---- */
+html body .promo-wrap{padding:34px 0 42px}
+html body main > .promo-wrap:last-child{padding-bottom:72px}
+html body .promo-wrap + .cta-band{padding-top:0!important}
+html body .promo-wrap + section{padding-top:48px}
+html body .slider-section + .promo-wrap{padding-top:10px}
+@media(min-width:701px){html body footer .footer-inner{padding-right:96px}}
+@media(max-width:700px){html body footer{padding-bottom:104px}}
